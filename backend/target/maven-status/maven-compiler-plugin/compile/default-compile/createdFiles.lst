@@ -1,0 +1,12 @@
+com\whatsapp\core\repository\UserRepository.class
+com\whatsapp\core\WhatsAppApplication.class
+com\whatsapp\core\model\MessageStatus.class
+com\whatsapp\core\service\ChatService.class
+com\whatsapp\core\model\Message.class
+com\whatsapp\core\model\User.class
+com\whatsapp\core\WhatsAppApplication$1.class
+com\whatsapp\core\repository\MessageRepository.class
+com\whatsapp\core\service\AuthService.class
+com\whatsapp\core\controller\ChatController.class
+com\whatsapp\core\model\ChatResponse.class
+com\whatsapp\core\controller\AuthController.class

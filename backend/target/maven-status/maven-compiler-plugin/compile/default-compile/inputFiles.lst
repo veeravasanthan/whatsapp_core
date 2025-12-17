@@ -1,0 +1,11 @@
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\controller\AuthController.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\service\ChatService.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\service\AuthService.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\model\Message.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\repository\MessageRepository.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\repository\UserRepository.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\controller\ChatController.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\model\ChatResponse.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\model\MessageStatus.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\model\User.java
+D:\whatsapp-core\backend\src\main\java\com\whatsapp\core\WhatsAppApplication.java
